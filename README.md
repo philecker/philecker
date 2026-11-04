@@ -19,21 +19,16 @@ Always happy to collaborate. If something here looks useful, open an issue or sa
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🧰 <a href="https://github.com/philecker/elmer-ha">Elmer</a></h4>
+    <td>
+      <br>
+      🧰 <a href="https://github.com/philecker/elmer-ha"><b>Elmer</b></a> &nbsp;<sub>for Home Assistant</sub>
+      <br><br>
       Home maintenance tracking that lives in the Home Assistant sidebar: routines, parts on the shelf, and what's due next. No cloud account, no second app.
       <br><br>
       <code>Home Assistant</code> <code>HACS</code> <code>JavaScript</code>
       <br><br>
       <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=philecker&repository=elmer-ha&category=integration">Install with HACS →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🖼️ <a href="https://github.com/philecker/phillow-dark">Phillow Dark</a></h4>
-      A dark theme for VS Code, Warp and Alfred, tuned for readability during long sessions in the editor and terminal.
       <br><br>
-      <code>VS Code</code> <code>Warp</code> <code>Alfred</code>
-      <br><br>
-      <a href="https://marketplace.visualstudio.com/items?itemName=philecker.phillow-dark">Get it on the Marketplace →</a>
     </td>
   </tr>
 </table>
