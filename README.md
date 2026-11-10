@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/header-dark-mobile.svg">
+  <source media="(max-width: 700px)" srcset="./assets/header-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img alt="Phil Ecker — software engineer, 3D printer, tinkerer, problem solver" src="./assets/header-light.svg" width="100%">
 </picture>
@@ -25,34 +27,14 @@ Always happy to collaborate. If something here looks useful, open an issue or sa
       <br><br>
       Home maintenance tracking that lives in the Home Assistant sidebar: routines, parts on the shelf, and what's due next. No cloud account, no second app.
       <br><br>
-      <code>Home Assistant</code> <code>HACS</code> <code>JavaScript</code>
+      <code>Home Assistant</code> <code>HACS</code> <code>Marketplace</code> <code>JavaScript</code>
       <br><br>
-      <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=philecker&repository=elmer-ha&category=integration">Install with HACS →</a>
+      <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=philecker&repository=elmer-ha&category=integration">Install with Marketplace (HACS) →</a>
       <br><br>
     </td>
   </tr>
 </table>
 
-### Toolbox
-
-<p>
-  <sub><b>BUILD</b></sub><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/build-dark.svg">
-    <img alt="JavaScript, React, Vite, Node.js, Electron, HTML, CSS, Sass, MUI" src="./assets/build-light.svg" height="48">
-  </picture>
-</p>
-
-<p>
-  <sub><b>SHIP &amp; TINKER</b></sub><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ship-dark.svg">
-    <img alt="npm, pnpm, Git, GitHub, GitLab, Cypress, Python, Docker, Raspberry Pi" src="./assets/ship-light.svg" height="48">
-  </picture>
-</p>
-
 <br>
 
 <p align="center"><sub>Off the keyboard: printing functional parts, wiring up Home Assistant, and running too many containers on a Raspberry Pi.</sub></p>
-
-<!-- Toolbox icons from skill-icons by tandpfun (MIT): https://github.com/tandpfun/skill-icons -->
