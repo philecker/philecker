@@ -1,6 +1,4 @@
 <picture>
-  <source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="./assets/header-dark-mobile.svg">
-  <source media="(max-width: 700px)" srcset="./assets/header-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <img alt="Phil Ecker — software engineer, 3D printer, tinkerer, problem solver" src="./assets/header-light.svg" width="100%">
 </picture>
