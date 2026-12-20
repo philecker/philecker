@@ -29,9 +29,9 @@ Always happy to collaborate. If something here looks useful, open an issue or sa
       <br><br>
       Home maintenance tracking that lives in the Home Assistant sidebar: routines, parts on the shelf, and what's due next. No cloud account, no second app.
       <br><br>
-      <code>Home Assistant</code> <code>HACS</code> <code>Marketplace</code> <code>JavaScript</code>
+      <code>Home Assistant</code> <code>Marketplace</code>
       <br><br>
-      <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=philecker&repository=elmer-ha&category=integration">Install with Marketplace (HACS) →</a>
+      <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=philecker&repository=elmer-ha&category=integration">Install with Marketplace →</a>
       <br><br>
     </td>
   </tr>
