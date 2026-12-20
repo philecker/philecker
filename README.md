@@ -37,6 +37,4 @@ Always happy to collaborate. I hope something here looks useful, having trouble 
   </tr>
 </table>
 
-<br>
-
 <p align="center"><sub>Off the keyboard: printing functional parts, wiring up Home Assistant, and running too many containers on a Raspberry Pi.</sub></p>
