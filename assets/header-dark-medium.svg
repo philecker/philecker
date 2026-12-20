@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="64" viewBox="0 0 480 64" role="img" aria-labelledby="t d">
+  <title id="t">Phil Ecker</title>
+  <desc id="d">Software engineer, 3D printer, tinkerer and problem solver.</desc>
+  <style>
+    .nozzle { animation: travel 3.2s ease-in-out infinite alternate; }
+    .print  { animation: extrude 3.2s ease-in-out infinite alternate; transform-origin: -19.5px 0px; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes travel  { from { transform: translateX(-19.5px); } to { transform: translateX(19.5px); } }
+    @keyframes extrude { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes blink   { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .nozzle, .print, .cursor { animation: none; }
+      .nozzle { transform: translateX(19.5px); }
+    }
+  </style>
+  <defs>
+    <clipPath id="card"><rect width="480" height="64" rx="10"/></clipPath>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M19.5 0V20M0 19.5H20" stroke="#15201c" fill="none"/></pattern>
+    <linearGradient id="fade"><stop offset="0" stop-color="#0c1311"/><stop offset=".55" stop-color="#0c1311" stop-opacity=".2"/><stop offset="1" stop-color="#0c1311" stop-opacity="0"/></linearGradient>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="480" height="64" fill="#0c1311"/>
+    <rect width="480" height="64" fill="url(#grid)"/>
+    <rect width="480" height="64" fill="url(#fade)"/>
+    <rect width="480" height="64" rx="10" fill="none" stroke="#22302b" stroke-width="2"/>
+    <rect y="61" width="480" height="3" fill="#2ee59d"/>
+  </g>
+
+  <text x="17" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-1" fill="#e8f0ec">Phil Ecker<tspan class="cursor" dx="4" dy="-3" font-size="17" font-weight="400" fill="#2ee59d">▍</tspan></text>
+  <text x="18" y="49" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#8a9a93">software engineer <tspan fill="#2ee59d">·</tspan> 3d printer <tspan fill="#2ee59d">·</tspan> tinkerer</text>
+
+  <g transform="translate(434 61) scale(1)">
+    <rect x="-26" y="-3.3" width="52" height="3.1" rx="1.5" fill="#22312b"/>
+    <rect x="-27.75" y="-7.2" width="55.5" height="3.1" rx="1.5" fill="#2e4139"/>
+    <rect x="-28" y="-11.1" width="56" height="3.1" rx="1.5" fill="#22312b"/>
+    <rect x="-27" y="-15.0" width="54" height="3.1" rx="1.5" fill="#2e4139"/>
+    <rect x="-24.75" y="-18.9" width="49.5" height="3.1" rx="1.5" fill="#22312b"/>
+    <rect x="-22" y="-22.8" width="44" height="3.1" rx="1.5" fill="#2e4139"/>
+    <rect x="-20.25" y="-26.7" width="40.5" height="3.1" rx="1.5" fill="#22312b"/>
+    <g class="print"><rect x="-19.5" y="-30.6" width="39" height="3.1" rx="1.5" fill="#2ee59d"/></g>
+    <g class="nozzle"><g transform="translate(0 -31.2) scale(.36)"><rect x="-22" y="-58" width="44" height="34" rx="6" fill="#c9d6d0" opacity=".9"/><path d="M-9 -24H9L4 -6H-4Z" fill="#c9d6d0"/><circle cy="-2" r="2.5" fill="#2ee59d"/></g></g>
+  </g>
+</svg>
