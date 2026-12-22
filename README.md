@@ -15,11 +15,11 @@
   <a href="https://github.com/philecker?tab=achievements">achievements</a>
 </p>
 
-I build for the web with **JavaScript and React**, and when I'm not doing that I'm usually in the homelab or keeping an eye on a 3D print. I like small, well-made tools that fix one annoying problem properly. I'm also oddly motivated by digital badges, so a ⭐ goes a long way.
+I build for the web with **JavaScript and React**, and when I'm not doing that I'm usually in the homelab or keeping an eye on a 3D print. I like small, well-made tools that fix annoying problems. I'm also oddly motivated by digital badges, so a ⭐ goes a long way.
 
-Always happy to collaborate. I hope something here looks useful, having trouble with something I built... open an issue or just send me an email to say hi.
+Always happy to 🤝 collaborate. I hope something here looks useful, having trouble with something I built... open an issue or just send me an email to say hi!
 
-### Now building
+### Currently Building
 
 <table>
   <tr>
